@@ -1,0 +1,306 @@
+# Royal Engg. Works (Regd.) | Full Site Reference
+
+> Official technical and company documentation for Royal Engg. Works (Regd.) (ROYAL), Ludhiana, Punjab, India. Canonical website: https://royalpresses.in/
+
+## Company Profile & Heritage
+
+- **Legal / Trade Name:** Royal Engg. Works (Regd.)
+- **Brand:** ROYAL
+- **Established:** 2005
+- **Quality Management Standard:** ISO 9001:2015
+- **Precision Standard (Double Crank Series):** JIS-B-6402 GRADE-1
+- **Manufacturing Plant Address:** 2658, St. No. 1, Vishwakarma Town, Dhuri Line, Ludhiana-141003, Punjab (INDIA)
+- **GPS Coordinates:** 30.881849981585376, 75.92489361454595 (https://maps.google.com/?q=30.881849981585376,75.92489361454595)
+- **Leadership & Contacts:** Mr. Ajay Shori (Proprietor): +91 8146100090 | Mr. Vikas Shori (Sales Manager): +91 9888302623
+- **Official Emails:** royalenggworks85@yahoo.com, vikasshori85@yahoo.com
+- **Sister Concerns:**
+  - Glory Engineering & Foundry Works (Established 1963): Precision Casting Unit
+  - Rimple Machine Tools (Established 1976): Manufacturer of Milling Machines
+- **Guidance:** Established in Ludhiana under the guidance of Sh. Sham Lal Shori and his sons Late Sh. Bajinder Shori and Sh. Rajinder Shori.
+
+### Mission, Quality Policy & Capabilities
+
+- **Mission:** Manufacture innovative power presses and milling machines with efficient performance, accuracy, and 100 percent customer satisfaction.
+- **In-House Manufacturing:** Turning, boring, drilling, tapping, milling, welding, and full-load press run checks before dispatch.
+- **Quality Controls:** Verified graded castings, rolled steel plates, alloy steel shafts, in-process dimensional inspection, and final load testing.
+- **Customization:** Shut height, stroke length, bolster bed size, and pneumatic die cushions built to buyer specification.
+- **After-Sales Support:** Installation assistance, operator guidance, genuine stocked spare parts (gears, pneumatic clutches, gunmetal bushes, shafts), field maintenance, and Annual Maintenance Contracts (AMCs).
+- **Industrial Operations Supported:** Blanking, forming, cutting, piercing, bending, punching, trimming, curling, deep drawing, straightening, and coining.
+- **Sectors Served:** Automobile components, electrical switchboards, hardware, stainless utensils, and sheet-metal fabrication.
+
+## Public Website Routes
+
+- [Home](https://royalpresses.in/): Overview, H-Frame press animation, mission, and manufacturing commitments.
+- [Drive System & Safety Controls](https://royalpresses.in/drive-system.html): H-Frame construction, 6 mechanical assemblies, clutch systems, and operator safeguards.
+- [Technical Specifications](https://royalpresses.in/specifications.html): Interactive specifications across 8 published series (10T to 300T) and custom-rated lines.
+- [Machine Range & Plant Heritage](https://royalpresses.in/machine-range.html): 11 core machine lines, specialty forging presses, ISO 9001:2015 quality workflow, and Ludhiana plant gallery.
+- [Contact & Request Quote](https://royalpresses.in/contact.html): Factory address, direct phone/email contacts, service/AMC overview, and RFQ form.
+
+## Drive System & Mechanical Subsystems (H-Frame Anatomy)
+
+### Top-Mounted Drive Motor (2 - 40 HP | 1440 RPM)
+
+Industrial electric motor mounted on the upper frame cradle driving the flywheel via belt transmission.
+
+- Motor ratings span 2 HP (10T C-Frame) up to 30 HP (300T H-Frame) and 40 HP (Double Crank variable)
+- Standard 1440 RPM electric motor speed across mechanical and pneumatic series
+- Designed for steady production across blanking, piercing, and drawing shifts
+
+### Flywheel & Perimeter Guard (525 - 1478 mm Dia)
+
+Heavy cast flywheel enclosed in protective sheet-metal guards stores kinetic energy for consistent stroke delivery.
+
+- Flywheel diameters scale from 525 mm (10T C-Frame) to 1478 mm (300T H-Frame)
+- Available in ungeared (NG), high-speed geared (HG), and standard geared (SG) builds
+- Full safety guards isolate rotating belts and flywheel inertia from the operator
+
+### Special Alloy Steel Crankshaft (85 - 255 mm Dia)
+
+Crankshaft machined from special alloy steel and fitted in gunmetal bushes for smooth working and longer service life.
+
+- C-Frame crankshaft diameters from 85 mm to 178 mm; H-Frame from 102 mm to 255 mm
+- Fixed and adjustable stroke options from 40 mm up to 280 mm across published lines
+- Supported inside solid steel cross-ribbed frame walls to hold alignment under load
+
+### Aligned Slide / Ram & Knock-Out (20 - 200 SPM)
+
+Table and ram are aligned to each other for accurate forming, paired with a knock-out mechanism to eject finished steel parts.
+
+- Guide plates hold vertical slide accuracy across repetitive production strokes
+- Knock-out mechanism ejects formed workpieces cleanly after bottom dead center
+- Rated 30 to 55 SPM on C/H presses and up to 200 SPM on Cross Shaft NG presses
+
+### Bolster Plate & Bed Table (Up to 1200 x 1200 mm)
+
+Machined bed and bolster plate supporting dies for blanking, forming, cutting, piercing, bending, punching, and coining.
+
+- H-Frame beds scale from 450 x 450 mm (30T) up to 1200 x 1200 mm (300T)
+- Optional pneumatic die cushion on C-Type, H-Type Pneumatic, and Cross Shaft series
+- Cross-ribbed solid steel base supports heavy die setups across steel fabrication
+
+### Pneumatic Clutch & Safety Controls (5.5 kg/cm2 Clutch Air)
+
+Operator control station with air gauges, emergency stop, clutch control, and safeguarding to protect hands and arms during operation.
+
+- Required clutch air pressure of 5.5 kg/cm2 and die cushion air pressure of 5 kg/cm2
+- Available with two-hand operator controls, shrouded foot switch, and safety guards
+- Supports single-stroke and continuous production runs with regular inspection checks
+
+### Frame Construction & Operator Safety Controls
+
+- Solid steel frames with internal cross ribbing maintain parallel table-to-ram alignment throughout sheet-metal forming operations.
+- Special alloy steel crankshafts supported in precision-bored gunmetal bushes.
+- Available with mechanical clutches for continuous blanking or 5.5 kg/cm2 pneumatic friction clutch and brake systems.
+- Integrated knock-out bar ejects stamped components cleanly after each working stroke.
+- Sheet-steel flywheel and belt guards enclose rotating drive mass away from operator reach.
+- Two-hand safety controls and shrouded foot switches help prevent accidental actuation; safeguards must remain fitted during production with regular clutch, brake, lubrication, and die clearance inspections.
+
+## Complete Machine Range (11 Core Lines + Specialty Builds)
+
+### H-Type / Pillar Type Power Press (30T - 300T)
+
+- **Category:** Mechanical (Core Line)
+- **Key Specs:** Stroke 76-225 mm | Bed 450x450 to 1200x1200 mm | 3-30 HP
+- **Description:** Closed H-shaped frame designed for high-load operations including heavy stamping, automobile body parts, deep drawing, and large sheet fabrication.
+
+### Double Crank Cross Shaft Power Press (110T - 300T)
+
+- **Category:** Mechanical (JIS-B-6402 GR-1)
+- **Key Specs:** Bolster up to 2700x940 mm | Twin Crank | 10-40 HP
+- **Description:** Combines a double crank mechanism with cross-shaft drive for progressive die work, automobile components, and large fabrication.
+
+### C-Type / Inclinable Power Press (10T - 150T)
+
+- **Category:** Mechanical (Gap Frame)
+- **Key Specs:** Stroke 50-150 mm | Bed 325x500 to 760x1100 mm | 30-55 SPM
+- **Description:** C-shaped gap-frame mechanical press providing easy access to the working area for sheet metal, hardware, and utensil production.
+
+### Cross Shaft Power Press (35T - 250T)
+
+- **Category:** Mechanical (NG / HG / SG)
+- **Key Specs:** Up to 200 SPM (NG) | Bolster up to 1500x900 mm
+- **Description:** Crank and cross-shaft drive mechanism providing smooth power transmission across punching, blanking, embossing, and bending.
+
+### H-Type Pneumatic Power Press (30T - 300T)
+
+- **Category:** Pneumatic (Air Clutch)
+- **Key Specs:** 5.5 kg/cm2 clutch | 3-30T die cushion | 30-50 SPM
+- **Description:** Uses compressed air clutch control combined with a rigid H-shaped frame for controlled force application and steady production cycles.
+
+### C-Type Pneumatic Power Press (10T - 150T)
+
+- **Category:** Pneumatic (Air Clutch)
+- **Key Specs:** 5.5 kg/cm2 clutch | 1.6-15T cushion | 30-55 SPM
+- **Description:** Compact C-shaped gap frame with three-side access and pneumatic clutch control for small to medium-sized stamped parts.
+
+### Over Crank Shearing Machine (1270 - 3100 mm)
+
+- **Category:** Shears & Brakes (Up to 12 mm MS)
+- **Key Specs:** 6/8 mm & 10/12 mm MS | 2-6 blade segments | 10-30 HP
+- **Description:** Heavy-duty mechanical over-crank machine for straight-line cutting of mild steel plates, sheets, aluminum, and strips.
+
+### Mechanical Press Brake Machine (20T - 200T)
+
+- **Category:** Shears & Brakes (Up to 3125 mm)
+- **Key Specs:** 1.6 to 8 mm plate bending | 11 published MP8 models
+- **Description:** Operates using a flywheel-and-crank mechanical drive for high-speed repetitive sheet and plate bending into cabinets and panels.
+
+### Straight Side Single Crank Power Press (Custom Specification)
+
+- **Category:** Custom & Hydraulic (Call / Email)
+- **Key Specs:** Closed straight-side frame | Call +91 8146100090 for specs
+- **Description:** Closed straight-side frame with a single crank mechanism for automobile components, electrical hardware, and progressive die production.
+
+### Hydraulic Power Press (C, H, 4-Column & Pillar)
+
+- **Category:** Custom & Hydraulic (Call / Email)
+- **Key Specs:** Automatic & semi-automatic | Call +91 8146100090 for specs
+- **Description:** Hydraulic cylinder-and-piston press available in C-Frame, H-Frame, Four-Column, and Pillar configurations for heavy forming.
+
+### Hydraulic Shearing Machine (MS, SS & Aluminum)
+
+- **Category:** Custom & Hydraulic (Call / Email)
+- **Key Specs:** Controlled hydraulic blade force | Call +91 8146100090 for specs
+- **Description:** Hydraulic cutting machine delivering controlled blade force across mild steel, stainless steel, and aluminum sheet service centers.
+
+### Specialty & Forging Lines
+
+- **Friction Screw Presses**, **Cold Forging Knuckle Joint Presses**, **Hot Forging Presses**, and custom-tonnage builds built to application requirements.
+- **Custom-Rated Lines (Straight Side Single Crank Power Press, Hydraulic Power Press, Hydraulic Shearing Machine):** Technical specifications are prepared per buyer requirement via +91 8146100090, +91 9888302623, or royalenggworks85@yahoo.com.
+
+## Published Technical Specification Tables (8 Series)
+
+### H-Frame / Pillar Press (30T - 300T)
+
+Closed H-shaped frame designed for high-load punching, blanking, bending, heavy stamping, and deep drawing.
+
+| Specification Parameter | 30 T | 50 T | 80 T | 100 T | 150 T | 200 T | 250 T | 300 T |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Crank Shaft Dia (mm) | 102 | 110 | 140 | 153 | 178 | 204 | 228 | 255 |
+| Stroke (mm) | 76 | 102 | 115 | 125 | 152 | 175 | 200 | 225 |
+| Bed to Ram Distance (mm) | 355 | 380 | 405 | 450 | 510 | 600 | 700 | 750 |
+| Bed Size (W x L mm) | 450 x 450 | 500 x 500 | 600 x 600 | 700 x 700 | 750 x 750 | 850 x 850 | 1000 x 1000 | 1200 x 1200 |
+| Fly Wheel Dia (mm) | 710 | 830 | 910 | 1020 | 1210 | 1270 | 1390 | 1478 |
+| Gear Dia (mm) | 610 | 663 | 785 | 867 | 1010 | 1066 | 125 | 1326 |
+| Motor H.P. / RPM | 3 / 1440 | 5 / 1440 | 7.5 / 1440 | 10 / 1440 | 15 / 1440 | 20 / 1440 | 25 / 1440 | 30 / 1440 |
+| Strokes per Minute | 50 | 50 | 40 | 40 | 35 | 35 | 30 | 30 |
+
+### H-Frame Pneumatic Press (30T - 300T | Air Clutch)
+
+Rigid H-shaped pillar frame combined with compressed-air clutch control at 5.5 kg/cm2 and die cushion support.
+
+| Specification Parameter | 30 T | 50 T | 80 T | 100 T | 150 T | 200 T | 250 T | 300 T |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Crank Shaft Dia (mm) | 102 | 110 | 140 | 153 | 178 | 204 | 228 | 255 |
+| Stroke (mm) | 76 | 102 | 115 | 125 | 152 | 175 | 200 | 225 |
+| Bed to Ram Distance (mm) | 355 | 380 | 405 | 450 | 510 | 600 | 700 | 750 |
+| Bed Size (W x L mm) | 450 x 450 | 500 x 500 | 600 x 600 | 700 x 700 | 750 x 750 | 850 x 850 | 1000 x 1000 | 1200 x 1200 |
+| Fly Wheel Dia (mm) | 710 | 830 | 910 | 1020 | 1210 | 1270 | 1390 | 1478 |
+| Gear Dia (mm) | 610 | 663 | 785 | 867 | 1010 | 1066 | 125 | 1326 |
+| Clutch Air Pressure (Kg/Cm2) | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 |
+| Die Cushion Capacity (T) | 3.0 | 5.0 | 5.0 | 10.0 | 15.0 | 20.0 | 25.0 | 30.0 |
+| Cushion Stroke Length (mm) | 45 | 65 | 65 | 85 | 100 | 110 | 110 | 120 |
+| Cushion Air Pressure (Kg/Cm2) | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| Motor H.P. / RPM | 3 / 1440 | 5 / 1440 | 7.5 / 1440 | 10 / 1440 | 15 / 1440 | 20 / 1440 | 25 / 1440 | 30 / 1440 |
+| Strokes per Minute | 50 | 50 | 40 | 40 | 35 | 35 | 30 | 30 |
+
+### C-Frame / Inclinable (10T - 150T)
+
+C-shaped gap-frame structure with easy working-area access for punching, blanking, bending, embossing, and sheet metal.
+
+| Specification Parameter | 10 T | 20 T | 30 T | 50 T | 75 T | 100 T | 150 T |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Crank Shaft Dia (mm) | 85 | 95 | 102 | 110 | 140 | 153 | 178 |
+| Stroke (mm) | 50 | 76 | 76 | 100 | 112 | 125 | 150 |
+| Bed to Ram Distance (mm) | 280 | 325 | 355 | 432 | 482 | 600 | 650 |
+| Bed Size (W x L mm) | 325 x 500 | 382 x 560 | 445 x 660 | 530 x 752 | 610 x 782 | 675 x 1020 | 760 x 1100 |
+| Fly Wheel Dia (mm) | 525 | 660 | 710 | 830 | 910 | 890 | 1210 |
+| Gear Dia (mm) | 535 | 561 | 610 | 660 | 780 | 865 | 1010 |
+| Motor H.P. / RPM | 2 / 1440 | 2 / 1440 | 3 / 1440 | 5 / 1440 | 7.5 / 1440 | 10 / 1440 | 15 / 1440 |
+| Strokes per Minute | 55 | 50 | 50 | 40 | 40 | 40 | 30 |
+
+### C-Frame Pneumatic (10T - 150T | Air Clutch)
+
+Compact gap-frame pneumatic press providing three-side access for high-speed electrical, hardware, and automotive stamping.
+
+| Specification Parameter | 10 T | 20 T | 30 T | 50 T | 75 T | 100 T | 150 T |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Crank Shaft Dia (mm) | 85 | 95 | 102 | 110 | 140 | 153 | 178 |
+| Stroke (mm) | 50 | 76 | 76 | 100 | 112 | 125 | 150 |
+| Bed to Ram Distance (mm) | 280 | 325 | 355 | 432 | 482 | 600 | 650 |
+| Bed Size (W x L mm) | 325 x 500 | 382 x 560 | 445 x 660 | 530 x 752 | 610 x 782 | 675 x 1020 | 760 x 1100 |
+| Fly Wheel Dia (mm) | 525 | 660 | 710 | 830 | 910 | 890 | 1210 |
+| Gear Dia (mm) | 535 | 561 | 610 | 660 | 780 | 865 | 1010 |
+| Clutch Air Pressure (Kg/Cm2) | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 | 5.5 |
+| Die Cushion Capacity (T) | 1.6 | 1.6 | 3.0 | 5.0 | 5.0 | 10.0 | 15.0 |
+| Cushion Stroke Length (mm) | 25 | 25 | 45 | 65 | 65 | 85 | 100 |
+| Cushion Air Pressure (Kg/Cm2) | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| Motor H.P. / RPM | 2 / 1440 | 2 / 1440 | 3 / 1440 | 5 / 1440 | 7.5 / 1440 | 10 / 1440 | 15 / 1440 |
+| Strokes per Minute | 55 | 50 | 50 | 40 | 40 | 40 | 30 |
+
+### Cross Shaft Series (REW) (35T - 250T | Up to 200 SPM)
+
+Crank and cross-shaft drive mechanism for balanced force distribution across Ungeared (NG), High-Speed Geared (HG), and Standard Geared (SG) models.
+
+| Specification Parameter | REW-35 NG | REW-35 HG | REW-35 SG | REW-45 NG | REW-45 HG | REW-45 SG | REW-63 NG | REW-63 HG | REW-63 SG | REW-80 HG | REW-80 SG | REW-110 HG | REW-110 SG | REW-160 HG | REW-160 SG | REW-200 HG | REW-200 SG | REW-250 HG | REW-250 SG |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capacity (Tonne) | 35 | 35 | 35 | 45 | 45 | 45 | 63 | 63 | 63 | 80 | 80 | 110 | 110 | 160 | 160 | 200 | 200 | 250 | 250 |
+| Fix Stroke (mm) | 40 | 40 | 90 | 50 | 50 | 110 | 50 | 50 | 130 | 60 | 150 | 70 | 160 | 80 | 200 | 90 | 220 | 100 | 250 |
+| Adjustable Stroke (mm) | 8-40 | 8-40 | 8-88 | 8-50 | 8-50 | 8-88 | 8-50 | 8-50 | 8-100 | 8-60 | 8-100 | 8-70 | 8-125 | - | 8-160 | - | - | - | 20-160 |
+| SPM (Fix) | 150 | 130 | 80 | 140 | 120 | 70 | 130 | 100 | 60 | 100 | 60 | 80 | 50 | 80 | 40 | 65 | 35 | 55 | 30 |
+| SPM (Variable) | 100-200 | 80-170 | 60-90 | 100-180 | 80-160 | 50-80 | 100-160 | 70-150 | 40-70 | 60-130 | 40-70 | 60-120 | 35-60 | 50-100 | 30-50 | 40-80 | 25-45 | 30-70 | 25-40 |
+| Die Height (mm) | 250 | 250 | 250 | 270 | 270 | 270 | 300 | 300 | 300 | 330 | 330 | 360 | 360 | 400 | 400 | 450 | 450 | 450 | 450 |
+| Slide Area (mm) | 380x300 | 380x300 | 380x300 | 430x350 | 430x350 | 430x350 | 500x400 | 500x400 | 500x400 | 560x460 | 560x460 | 650x520 | 650x520 | 720x580 | 720x580 | 860x650 | 860x650 | 960x720 | 960x720 |
+| Bolster Area (mm) | 780x400 | 780x400 | 780x400 | 840x440 | 840x440 | 840x440 | 900x520 | 900x520 | 900x520 | 1050x600 | 1050x600 | 1150x680 | 1150x680 | 1250x760 | 1250x760 | 1400x840 | 1400x840 | 1500x900 | 1500x900 |
+| Bolster Thickness (mm) | 85 | 85 | 85 | 110 | 110 | 110 | 120 | 120 | 120 | 140 | 140 | 140 | 140 | 160 | 160 | 180 | 180 | 180 | 180 |
+| Main Motor Fix (HP x P) | 3x4 | 3x4 | 3x4 | 5x4 | 5x4 | 5x4 | 7.5x4 | 7.5x4 | 7.5x4 | 7.5x4 | 7.5x4 | 10x4 | 10x4 | 15x4 | 15x4 | 20x4 | 20x4 | 25x4 | 25x4 |
+| Die Cushion Capacity (T) | 3.5 | 3.5 | 3.5 | 3.5 | 3.5 | 3.5 | 6 | 6 | 6 | 6 | 6 | 8 | 8 | 10 | 10 | 14 | 14 | 14 | 14 |
+
+### Double Crank Cross Shaft (110T - 300T | JIS-B-6402 Grade-1)
+
+Double crank mechanism with cross-shaft drive built to JIS-B-6402 Grade-1 accuracy for progressive dies and large panels.
+
+| Specification Parameter | REW-2-110 (S) | REW-2-110 (H) | REW-2-160 (S) | REW-2-160 (H) | REW-2-200 (S) | REW-2-200 (H) | REW-2-250 (S) | REW-2-250 (H) | REW-2-300 (S) | REW-2-300 (H) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capacity (tf) | 110 | 110 | 160 | 160 | 200 | 200 | 250 | 250 | 300 | 300 |
+| Length of Stroke (mm) | 180 | 110 | 200 | 130 | 230 | 150 | 250 | 180 | 280 | 180 |
+| SPM (Fixed) | 50 | 70 | 40 | 60 | 35 | 50 | 30 | 45 | 30 | 45 |
+| SPM (Variable) | 35-65 | 45-90 | 30-50 | 35-70 | 25-45 | 30-60 | 22-40 | 30-50 | 20-35 | 30-50 |
+| Die Height (mm) | 400 | 350 | 450 | 400 | 500 | 450 | 550 | 450 | 550 | 450 |
+| Area of Slide (mm) | 1430x520 | 1430x520 | 1560x580 | 1560x580 | 1850x650 | 1850x650 | 2100x700 | 2100x700 | 2100x800 | 2100x800 |
+| Area of Bolster (mm) | 1880x680 | 1880x680 | 2040x760 | 2040x760 | 2420x840 | 2420x840 | 2700x920 | 2700x920 | 2700x940 | 2700x940 |
+| Bolster Thickness (mm) | 150 | 150 | 160 | 160 | 170 | 170 | 180 | 180 | 200 | 200 |
+| Main Motor (Fixed / Var) | 10HP / 15HP | 10HP / 15HP | 15HP / 20HP | 15HP / 20HP | 20HP / 25HP | 20HP / 25HP | 25HP / 30HP | 25HP / 30HP | 30HP / 40HP | 30HP / 40HP |
+| Overall Height (mm) | 3098 | 3013 | 3378 | 3293 | 3730 | 3730 | 4138 | 4138 | 4368 | 4218 |
+| Accuracy Standard | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 | JIS-B-6402 GR-1 |
+
+### Over Crank Shearing (1270 - 3100 mm MS)
+
+Mechanical over-crank guillotine shear for cutting mild steel plates, sheets, aluminum, and strips up to 12 mm MS.
+
+| Specification Parameter | REW O1250 | REW O2000 | REW O2500 | REW H2000 | REW H2500 | REW H3000 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Shearing Length MS (mm) | 1270 / 1525 | 2050 | 2540 | 2050 | 2540 | 3100 |
+| Shearing Thickness MS (mm) | 6 / 8 | 6 / 8 | 6 / 8 | 10 / 12 | 10 / 12 | 10 / 12 |
+| Size of Blades (mm) | 1270x75x23 | 2050x75x23 | 2540x75x23 | 2050x100x23 | 2540x100x23 | 3100x100x23 |
+| Blade Segments | 2 | 4 | 4 | 4 | 4 | 6 |
+| Max. Back Gauge Gap (mm) | 20-500 | 20-600 | 20-600 | 20-600 | 20-600 | 20-600 |
+| Max. Front Gauge Gap (mm) | 600 | 750 | 750 | 750 | 750 | 750 |
+| Strokes / Min | 40 / 35 | 40 / 35 | 40 / 35 | 35 / 30 | 35 / 30 | 35 / 30 |
+| Required HP / 1440 RPM | 10 | 15 | 20 | 25 | 25 | 30 |
+
+### Mechanical Press Brake (20T - 200T | Up to 3125 mm)
+
+Flywheel-and-crank mechanical press brake designed for repetitive sheet metal and plate bending across 11 models.
+
+| Specification Parameter | MP8 215 (20T) | MP8 229 (25T) | MP8 620 (65T) | MP8 825 (80T) | MP8 1025 (100T) | MP8 1031 (100T) | MP8 1225 (120T) | MP8 1231 (125T) | MP8 1420 (140T) | MP8 1531 (150T) | MP8 2031 (200T) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capacity (Tons) | 20 | 25 | 65 | 80 | 100 | 100 | 120 | 125 | 140 | 150 | 200 |
+| Bending Cap. (L x Thk mm) | 1525x1.6 | 2030x1.6 | 2030x4 | 2540x4 | 2540x5 | 3125x4 | 2540x5 | 3125x5 | 2030x8 | 3125x6 | 3125x8 |
+| Dist. Between Housing (mm) | 990 | 1220 | 1220 | 1700 | 1700 | 1700 | 1700 | 1700 | 1420 | 1900 | 1900 |
+| Stroke Length (mm) | 50 | 50 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 |
+| Strokes / Min | 30 | 30 | 30 | 30 | 25 | 25 | 25 | 25 | 25 | 25 | 20 |
+| Shut Height (mm) | 200 | 200 | 220 | 220 | 275 | 275 | 275 | 275 | 275 | 275 | 275 |
+| Die Space (mm) | 1525x125 | 2030x150 | 2030x200 | 2540x200 | 2540x254 | 3125x200 | 2540x254 | 3125x254 | 2030x254 | 3125x254 | 3125x254 |
+| Main Motor (H.P.) | 3 | 5 | 7.5 | 10 | 15 | 15 | 20 | 20 | 25 | 25 | 30 |
+| Approx. Weight (Kgs) | 2150 | 2450 | 3300 | 5500 | 6900 | 7800 | 8300 | 8900 | 6500 | 9400 | 12500 |

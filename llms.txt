@@ -1,0 +1,43 @@
+# Royal Engg. Works (Regd.)
+
+> ISO 9001:2015 certified Indian manufacturer of heavy-duty mechanical, pneumatic, and hydraulic power presses, mechanical press brakes, and shearing machines in Ludhiana, Punjab (established 2005).
+
+Royal Engg. Works (Regd.), branded as ROYAL, manufactures industrial metal-forming machinery ranging from 10 tonnes to 300 tonnes at its manufacturing plant in Vishwakarma Town, Dhuri Line, Ludhiana, Punjab, India. The company works alongside its sister concerns Glory Engineering & Foundry Works (established 1963, precision casting unit) and Rimple Machine Tools (established 1976, universal milling machines) under the leadership of Sh. Sham Lal Shori, Late Sh. Bajinder Shori, and Sh. Rajinder Shori.
+
+In-house capabilities cover casting, lathe turning, precision boring, radial drilling, tapping, milling, welding, assembly, and full-load press run inspection prior to dispatch. Standard and custom builds (shut height, stroke length, bolster bed dimensions, and pneumatic die cushions) serve sheet-metal fabrication, automobile components, electrical switchboards, hardware, and stainless-steel utensil production.
+
+## Core Pages
+
+- [Home](https://royalpresses.in/): Overview of Royal Engg. Works (Regd.), H-Frame power press architecture, mission, and Ludhiana manufacturing commitments.
+- [Machine Range & Plant Heritage](https://royalpresses.in/machine-range.html): Full 11-line machinery catalog (mechanical presses, pneumatic presses, shears, press brakes, custom and hydraulic builds), specialty forging presses, sister-concern heritage (1963 / 1976 / 2005), ISO 9001:2015 quality policy, and plant photographs.
+- [Technical Specifications (10T to 300T)](https://royalpresses.in/specifications.html): Published technical parameters (crankshaft diameter, stroke length, die height, bolster bed size, flywheel diameter, motor HP/RPM, strokes per minute, and die cushion capacity) across 8 series plus 3 custom-rated machinery lines.
+- [Drive System & Safety Controls](https://royalpresses.in/drive-system.html): Construction details for the 6 H-Frame press assemblies (drive motor, flywheel and perimeter guard, special alloy steel crankshaft in gunmetal bushes, aligned ram and knock-out mechanism, bolster table, pneumatic clutch and operator safety controls).
+- [Contact & Request Quote](https://royalpresses.in/contact.html): Ludhiana factory address, GPS coordinates, direct proprietor and sales phone contacts, enquiry emails, installation/spare-parts/AMC support details, and RFQ builder.
+
+## Detailed Reference & Sitemap
+
+- [Full Product & Specification Reference (llms-full.txt)](https://royalpresses.in/llms-full.txt): Single-file Markdown reference containing complete technical specification tables across all 8 published series, drive subsystem ratings, and full product descriptions.
+- [XML Sitemap](https://royalpresses.in/sitemap.xml): Canonical list of all public pages on royalpresses.in.
+
+## Product Lines
+
+- H-Type / Pillar Type Power Press (30T to 300T)
+- H-Type Pneumatic Power Press (30T to 300T, 5.5 kg/cm2 clutch air pressure, 3T to 30T die cushion)
+- C-Type / Inclinable Power Press (10T to 150T)
+- C-Type Pneumatic Power Press (10T to 150T, 5.5 kg/cm2 clutch air pressure, 1.6T to 15T die cushion)
+- Cross Shaft Power Press (REW 35T to 250T in Ungeared NG, High-Speed Geared HG, and Standard Geared SG models; up to 200 SPM)
+- Double Crank Cross Shaft Power Press (REW-2 series, 110T to 300T, built to JIS-B-6402 Grade-1 accuracy)
+- Over Crank Shearing Machine (1270 mm to 3100 mm cutting length, 6/8 mm to 10/12 mm mild steel)
+- Mechanical Press Brake Machine (MP8 series, 20T to 200T, up to 3125 mm bending length)
+- Straight Side Single Crank Power Press (custom specification)
+- Hydraulic Power Press (C-Frame, H-Frame, Four-Column, and Pillar configurations; custom specification)
+- Hydraulic Shearing Machine (mild steel, stainless steel, and aluminum; custom specification)
+- Specialty Forging Presses: Friction Screw Presses, Cold Forging Knuckle Joint Presses, Hot Forging Presses, and custom-tonnage builds
+
+## Contact Details
+
+- Address: 2658, St. No. 1, Vishwakarma Town, Dhuri Line, Ludhiana-141003, Punjab, India
+- Coordinates: 30.881849981585376, 75.92489361454595
+- Phone (Mr. Ajay Shori, Proprietor): +91 8146100090
+- Phone (Mr. Vikas Shori, Sales Manager): +91 9888302623
+- Email: royalenggworks85@yahoo.com, vikasshori85@yahoo.com

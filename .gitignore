@@ -49,3 +49,4 @@ images/site/*
 
 .DS_Store
 Thumbs.db
+anti-slop/
