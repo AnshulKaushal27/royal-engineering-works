@@ -50,15 +50,9 @@ function replaceTagInnerBalanced(html, id, innerHtml) {
   throw new Error(`Unclosed <${tagName} id="${id}">`);
 }
 
-function upsertNoscriptBefore(html, markerStr, blockId, innerHtml) {
+function removeNoscriptBlock(html, blockId) {
   const noscriptRegex = new RegExp(`\\s*<noscript data-seo-prerender="${blockId}">[\\s\\S]*?</noscript>`, "i");
-  const cleaned = html.replace(noscriptRegex, "");
-  const idx = cleaned.indexOf(markerStr);
-  if (idx === -1) {
-    throw new Error(`Could not find insertion marker for ${blockId}: ${markerStr}`);
-  }
-  const block = `<noscript data-seo-prerender="${blockId}">\n${innerHtml}\n        </noscript>\n\n        `;
-  return cleaned.slice(0, idx) + block + cleaned.slice(idx);
+  return html.replace(noscriptRegex, "");
 }
 
 function replaceJsonLd(html, jsonLdObj) {
@@ -216,16 +210,26 @@ function absUrl(relPath) {
   html = replaceTagInnerBalanced(html, "kpi-grid", `${kpiHtml}\n          `);
   html = replaceTagInnerBalanced(html, "spec-table", renderTableHtml(s, activeColIdx));
 
-  const noscriptTables = DATA.series.map((series) => `
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>${escapeHtml(series.name)} (${escapeHtml(series.badge)})</h3>
-            <p>${escapeHtml(series.subtitle)}</p>
+  const allSeriesPanels = DATA.series.map((series) => `
+          <article class="specs-panel spec-ref-panel" id="series-${escapeHtml(series.id)}">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">${escapeHtml(series.badge)}</span>
+                <h3>${escapeHtml(series.name)}</h3>
+                <p>${escapeHtml(series.subtitle)}</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=${encodeURIComponent(series.id)}#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=${encodeURIComponent(series.id)}" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
             <div class="table-wrap">
               <table class="spec-table">${renderTableHtml(series)}</table>
             </div>
-          </div>`).join("\n");
+          </article>`).join("\n");
 
-  html = upsertNoscriptBefore(html, '<div class="custom-spec-note">', "all-series", noscriptTables);
+  html = removeNoscriptBlock(html, "all-series");
+  html = replaceTagInnerBalanced(html, "all-series-panels", `${allSeriesPanels}\n        `);
 
   html = replaceJsonLd(html, {
     "@context": "https://schema.org",
@@ -269,10 +273,10 @@ function absUrl(relPath) {
   });
 
   fs.writeFileSync(filePath, html, "utf8");
-  console.log("Pre-rendered specifications.html (initial H-Frame 100T view + 8 series noscript tables)");
+  console.log("Pre-rendered specifications.html (initial H-Frame 100T view + 8 visible series reference tables)");
 }
 
-// 3. Pre-render drive-system.html (initial Motor view + full noscript assemblies list)
+// 3. Pre-render drive-system.html (initial Motor view + all 6 visible assemblies grid)
 {
   const filePath = path.join(rootDir, "drive-system.html");
   let html = fs.readFileSync(filePath, "utf8");
@@ -286,23 +290,18 @@ function absUrl(relPath) {
   html = replaceTagInnerBalanced(html, "anatomy-bullets", bulletsHtml);
   html = replaceTagInnerBalanced(html, "anatomy-metric", escapeHtml(first.metric));
 
-  const noscriptAssemblies = `
-          <div class="info-columns" style="margin-top:24px;">
-${DATA.hotspots.map((h, i) => `            <article class="info-panel">
-              <h3>${i + 1}. ${escapeHtml(h.title)} (${escapeHtml(h.badge)})</h3>
-              <p>${escapeHtml(h.summary)}</p>
-              <ul class="clean-list">
-                ${h.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("\n                ")}
-              </ul>
-            </article>`).join("\n")}
-          </div>`;
+  const assembliesGridHtml = DATA.hotspots.map((h, i) => `
+          <article class="info-panel" id="assembly-${escapeHtml(h.id)}">
+            <span class="anatomy-badge">${escapeHtml(h.badge)}</span>
+            <h3>${i + 1}. ${escapeHtml(h.title)}</h3>
+            <p>${escapeHtml(h.summary)}</p>
+            <ul class="clean-list">
+              ${h.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("\n              ")}
+            </ul>
+          </article>`).join("\n");
 
-  html = upsertNoscriptBefore(
-    html,
-    '      </div>\n    </section>\n\n    <section class="forge-section">',
-    "all-assemblies",
-    noscriptAssemblies
-  );
+  html = removeNoscriptBlock(html, "all-assemblies");
+  html = replaceTagInnerBalanced(html, "all-assemblies-grid", `${assembliesGridHtml}\n        `);
 
   html = replaceJsonLd(html, {
     "@context": "https://schema.org",
@@ -345,5 +344,5 @@ ${DATA.hotspots.map((h, i) => `            <article class="info-panel">
   });
 
   fs.writeFileSync(filePath, html, "utf8");
-  console.log("Pre-rendered drive-system.html (initial motor assembly + all 6 noscript assemblies)");
+  console.log("Pre-rendered drive-system.html (initial motor assembly + all 6 visible assemblies)");
 }

@@ -177,7 +177,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/styles.css?v=6" />
+  <link rel="stylesheet" href="./css/styles.css?v=7" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -250,6 +250,11 @@
 
     <section class="forge-section" id="specs-section">
       <div class="section-inner">
+        <div class="section-header">
+          <span class="section-kicker">Interactive Comparison</span>
+          <h2>Filter by Machinery Series &amp; Tonnage Model</h2>
+          <p>Switch between all 8 published series, highlight any model column, or filter specification parameters below.</p>
+        </div>
         <div class="series-tabs" id="series-tabs" role="tablist" aria-label="Press Series"></div>
 
         <div class="specs-panel">
@@ -297,13 +302,13 @@
 
           <div class="table-toolbar">
             <div class="table-actions-left">
-              <button type="button" class="btn btn-ghost" id="btn-toggle-table" aria-expanded="false" aria-controls="full-table-wrap">
-                Show Full Specification Table
+              <button type="button" class="btn btn-ghost" id="btn-toggle-table" aria-expanded="true" aria-controls="full-table-wrap">
+                Hide Full Specification Table
               </button>
               <button type="button" class="btn btn-ghost" id="btn-toggle-chart" aria-expanded="false" aria-controls="spec-chart-wrap" hidden>
                 View Original Spec Chart
               </button>
-              <div class="spec-filter-wrap" id="spec-filter-wrap" hidden>
+              <div class="spec-filter-wrap" id="spec-filter-wrap">
                 <label class="sr-only" for="spec-filter">Filter specification parameters</label>
                 <input id="spec-filter" type="search" placeholder="Filter parameter (e.g., Stroke, Motor)" />
                 <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-filter" hidden>Clear</button>
@@ -312,7 +317,7 @@
             <a href="./contact.html" class="btn btn-accent" id="btn-quote-selected">Quote Selected Model</a>
           </div>
 
-          <div class="table-wrap" id="full-table-wrap" hidden>
+          <div class="table-wrap" id="full-table-wrap">
             <table class="spec-table" id="spec-table"><thead><tr><th>Specification Parameter</th><th>30 T</th><th>50 T</th><th>80 T</th><th class="is-selected-col">100 T</th><th>150 T</th><th>200 T</th><th>250 T</th><th>300 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>102</td><td>110</td><td>140</td><td class="is-selected-col">153</td><td>178</td><td>204</td><td>228</td><td>255</td></tr><tr><td>Stroke (mm)</td><td>76</td><td>102</td><td>115</td><td class="is-selected-col">125</td><td>152</td><td>175</td><td>200</td><td>225</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>355</td><td>380</td><td>405</td><td class="is-selected-col">450</td><td>510</td><td>600</td><td>700</td><td>750</td></tr><tr><td>Bed Size (W x L mm)</td><td>450 x 450</td><td>500 x 500</td><td>600 x 600</td><td class="is-selected-col">700 x 700</td><td>750 x 750</td><td>850 x 850</td><td>1000 x 1000</td><td>1200 x 1200</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>710</td><td>830</td><td>910</td><td class="is-selected-col">1020</td><td>1210</td><td>1270</td><td>1390</td><td>1478</td></tr><tr><td>Gear Dia (mm)</td><td>610</td><td>663</td><td>785</td><td class="is-selected-col">867</td><td>1010</td><td>1066</td><td>125</td><td>1326</td></tr><tr><td>Motor H.P. / RPM</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td class="is-selected-col">10 / 1440</td><td>15 / 1440</td><td>20 / 1440</td><td>25 / 1440</td><td>30 / 1440</td></tr><tr><td>Strokes per Minute</td><td>50</td><td>50</td><td>40</td><td class="is-selected-col">40</td><td>35</td><td>35</td><td>30</td><td>30</td></tr></tbody></table>
             <div class="spec-empty-state" id="spec-empty-state" hidden>
               <p>No parameters in <strong id="empty-series-name"></strong> match "<span id="empty-filter-query"></span>".</p>
@@ -325,73 +330,6 @@
           </div>
         </div>
 
-        <noscript data-seo-prerender="all-series">
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>H-Frame / Pillar Press (30T - 300T)</h3>
-            <p>Closed H-shaped frame designed for high-load punching, blanking, bending, heavy stamping, and deep drawing.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>30 T</th><th>50 T</th><th>80 T</th><th>100 T</th><th>150 T</th><th>200 T</th><th>250 T</th><th>300 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td><td>204</td><td>228</td><td>255</td></tr><tr><td>Stroke (mm)</td><td>76</td><td>102</td><td>115</td><td>125</td><td>152</td><td>175</td><td>200</td><td>225</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>355</td><td>380</td><td>405</td><td>450</td><td>510</td><td>600</td><td>700</td><td>750</td></tr><tr><td>Bed Size (W x L mm)</td><td>450 x 450</td><td>500 x 500</td><td>600 x 600</td><td>700 x 700</td><td>750 x 750</td><td>850 x 850</td><td>1000 x 1000</td><td>1200 x 1200</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>710</td><td>830</td><td>910</td><td>1020</td><td>1210</td><td>1270</td><td>1390</td><td>1478</td></tr><tr><td>Gear Dia (mm)</td><td>610</td><td>663</td><td>785</td><td>867</td><td>1010</td><td>1066</td><td>125</td><td>1326</td></tr><tr><td>Motor H.P. / RPM</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td><td>20 / 1440</td><td>25 / 1440</td><td>30 / 1440</td></tr><tr><td>Strokes per Minute</td><td>50</td><td>50</td><td>40</td><td>40</td><td>35</td><td>35</td><td>30</td><td>30</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>H-Frame Pneumatic Press (30T - 300T | Air Clutch)</h3>
-            <p>Rigid H-shaped pillar frame combined with compressed-air clutch control at 5.5 kg/cm2 and die cushion support.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>30 T</th><th>50 T</th><th>80 T</th><th>100 T</th><th>150 T</th><th>200 T</th><th>250 T</th><th>300 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td><td>204</td><td>228</td><td>255</td></tr><tr><td>Stroke (mm)</td><td>76</td><td>102</td><td>115</td><td>125</td><td>152</td><td>175</td><td>200</td><td>225</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>355</td><td>380</td><td>405</td><td>450</td><td>510</td><td>600</td><td>700</td><td>750</td></tr><tr><td>Bed Size (W x L mm)</td><td>450 x 450</td><td>500 x 500</td><td>600 x 600</td><td>700 x 700</td><td>750 x 750</td><td>850 x 850</td><td>1000 x 1000</td><td>1200 x 1200</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>710</td><td>830</td><td>910</td><td>1020</td><td>1210</td><td>1270</td><td>1390</td><td>1478</td></tr><tr><td>Gear Dia (mm)</td><td>610</td><td>663</td><td>785</td><td>867</td><td>1010</td><td>1066</td><td>125</td><td>1326</td></tr><tr><td>Clutch Air Pressure (Kg/Cm2)</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td></tr><tr><td>Die Cushion Capacity (T)</td><td>3.0</td><td>5.0</td><td>5.0</td><td>10.0</td><td>15.0</td><td>20.0</td><td>25.0</td><td>30.0</td></tr><tr><td>Cushion Stroke Length (mm)</td><td>45</td><td>65</td><td>65</td><td>85</td><td>100</td><td>110</td><td>110</td><td>120</td></tr><tr><td>Cushion Air Pressure (Kg/Cm2)</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Motor H.P. / RPM</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td><td>20 / 1440</td><td>25 / 1440</td><td>30 / 1440</td></tr><tr><td>Strokes per Minute</td><td>50</td><td>50</td><td>40</td><td>40</td><td>35</td><td>35</td><td>30</td><td>30</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>C-Frame / Inclinable (10T - 150T)</h3>
-            <p>C-shaped gap-frame structure with easy working-area access for punching, blanking, bending, embossing, and sheet metal.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>10 T</th><th>20 T</th><th>30 T</th><th>50 T</th><th>75 T</th><th>100 T</th><th>150 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>85</td><td>95</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td></tr><tr><td>Stroke (mm)</td><td>50</td><td>76</td><td>76</td><td>100</td><td>112</td><td>125</td><td>150</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>280</td><td>325</td><td>355</td><td>432</td><td>482</td><td>600</td><td>650</td></tr><tr><td>Bed Size (W x L mm)</td><td>325 x 500</td><td>382 x 560</td><td>445 x 660</td><td>530 x 752</td><td>610 x 782</td><td>675 x 1020</td><td>760 x 1100</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>525</td><td>660</td><td>710</td><td>830</td><td>910</td><td>890</td><td>1210</td></tr><tr><td>Gear Dia (mm)</td><td>535</td><td>561</td><td>610</td><td>660</td><td>780</td><td>865</td><td>1010</td></tr><tr><td>Motor H.P. / RPM</td><td>2 / 1440</td><td>2 / 1440</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td></tr><tr><td>Strokes per Minute</td><td>55</td><td>50</td><td>50</td><td>40</td><td>40</td><td>40</td><td>30</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>C-Frame Pneumatic (10T - 150T | Air Clutch)</h3>
-            <p>Compact gap-frame pneumatic press providing three-side access for high-speed electrical, hardware, and automotive stamping.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>10 T</th><th>20 T</th><th>30 T</th><th>50 T</th><th>75 T</th><th>100 T</th><th>150 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>85</td><td>95</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td></tr><tr><td>Stroke (mm)</td><td>50</td><td>76</td><td>76</td><td>100</td><td>112</td><td>125</td><td>150</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>280</td><td>325</td><td>355</td><td>432</td><td>482</td><td>600</td><td>650</td></tr><tr><td>Bed Size (W x L mm)</td><td>325 x 500</td><td>382 x 560</td><td>445 x 660</td><td>530 x 752</td><td>610 x 782</td><td>675 x 1020</td><td>760 x 1100</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>525</td><td>660</td><td>710</td><td>830</td><td>910</td><td>890</td><td>1210</td></tr><tr><td>Gear Dia (mm)</td><td>535</td><td>561</td><td>610</td><td>660</td><td>780</td><td>865</td><td>1010</td></tr><tr><td>Clutch Air Pressure (Kg/Cm2)</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td></tr><tr><td>Die Cushion Capacity (T)</td><td>1.6</td><td>1.6</td><td>3.0</td><td>5.0</td><td>5.0</td><td>10.0</td><td>15.0</td></tr><tr><td>Cushion Stroke Length (mm)</td><td>25</td><td>25</td><td>45</td><td>65</td><td>65</td><td>85</td><td>100</td></tr><tr><td>Cushion Air Pressure (Kg/Cm2)</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Motor H.P. / RPM</td><td>2 / 1440</td><td>2 / 1440</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td></tr><tr><td>Strokes per Minute</td><td>55</td><td>50</td><td>50</td><td>40</td><td>40</td><td>40</td><td>30</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>Cross Shaft Series (REW) (35T - 250T | Up to 200 SPM)</h3>
-            <p>Crank and cross-shaft drive mechanism for balanced force distribution across Ungeared (NG), High-Speed Geared (HG), and Standard Geared (SG) models.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW-35 NG</th><th>REW-35 HG</th><th>REW-35 SG</th><th>REW-45 NG</th><th>REW-45 HG</th><th>REW-45 SG</th><th>REW-63 NG</th><th>REW-63 HG</th><th>REW-63 SG</th><th>REW-80 HG</th><th>REW-80 SG</th><th>REW-110 HG</th><th>REW-110 SG</th><th>REW-160 HG</th><th>REW-160 SG</th><th>REW-200 HG</th><th>REW-200 SG</th><th>REW-250 HG</th><th>REW-250 SG</th></tr></thead><tbody><tr><td>Capacity (Tonne)</td><td>35</td><td>35</td><td>35</td><td>45</td><td>45</td><td>45</td><td>63</td><td>63</td><td>63</td><td>80</td><td>80</td><td>110</td><td>110</td><td>160</td><td>160</td><td>200</td><td>200</td><td>250</td><td>250</td></tr><tr><td>Fix Stroke (mm)</td><td>40</td><td>40</td><td>90</td><td>50</td><td>50</td><td>110</td><td>50</td><td>50</td><td>130</td><td>60</td><td>150</td><td>70</td><td>160</td><td>80</td><td>200</td><td>90</td><td>220</td><td>100</td><td>250</td></tr><tr><td>Adjustable Stroke (mm)</td><td>8-40</td><td>8-40</td><td>8-88</td><td>8-50</td><td>8-50</td><td>8-88</td><td>8-50</td><td>8-50</td><td>8-100</td><td>8-60</td><td>8-100</td><td>8-70</td><td>8-125</td><td>-</td><td>8-160</td><td>-</td><td>-</td><td>-</td><td>20-160</td></tr><tr><td>SPM (Fix)</td><td>150</td><td>130</td><td>80</td><td>140</td><td>120</td><td>70</td><td>130</td><td>100</td><td>60</td><td>100</td><td>60</td><td>80</td><td>50</td><td>80</td><td>40</td><td>65</td><td>35</td><td>55</td><td>30</td></tr><tr><td>SPM (Variable)</td><td>100-200</td><td>80-170</td><td>60-90</td><td>100-180</td><td>80-160</td><td>50-80</td><td>100-160</td><td>70-150</td><td>40-70</td><td>60-130</td><td>40-70</td><td>60-120</td><td>35-60</td><td>50-100</td><td>30-50</td><td>40-80</td><td>25-45</td><td>30-70</td><td>25-40</td></tr><tr><td>Die Height (mm)</td><td>250</td><td>250</td><td>250</td><td>270</td><td>270</td><td>270</td><td>300</td><td>300</td><td>300</td><td>330</td><td>330</td><td>360</td><td>360</td><td>400</td><td>400</td><td>450</td><td>450</td><td>450</td><td>450</td></tr><tr><td>Slide Area (mm)</td><td>380x300</td><td>380x300</td><td>380x300</td><td>430x350</td><td>430x350</td><td>430x350</td><td>500x400</td><td>500x400</td><td>500x400</td><td>560x460</td><td>560x460</td><td>650x520</td><td>650x520</td><td>720x580</td><td>720x580</td><td>860x650</td><td>860x650</td><td>960x720</td><td>960x720</td></tr><tr><td>Bolster Area (mm)</td><td>780x400</td><td>780x400</td><td>780x400</td><td>840x440</td><td>840x440</td><td>840x440</td><td>900x520</td><td>900x520</td><td>900x520</td><td>1050x600</td><td>1050x600</td><td>1150x680</td><td>1150x680</td><td>1250x760</td><td>1250x760</td><td>1400x840</td><td>1400x840</td><td>1500x900</td><td>1500x900</td></tr><tr><td>Bolster Thickness (mm)</td><td>85</td><td>85</td><td>85</td><td>110</td><td>110</td><td>110</td><td>120</td><td>120</td><td>120</td><td>140</td><td>140</td><td>140</td><td>140</td><td>160</td><td>160</td><td>180</td><td>180</td><td>180</td><td>180</td></tr><tr><td>Main Motor Fix (HP x P)</td><td>3x4</td><td>3x4</td><td>3x4</td><td>5x4</td><td>5x4</td><td>5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>10x4</td><td>10x4</td><td>15x4</td><td>15x4</td><td>20x4</td><td>20x4</td><td>25x4</td><td>25x4</td></tr><tr><td>Die Cushion Capacity (T)</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>8</td><td>8</td><td>10</td><td>10</td><td>14</td><td>14</td><td>14</td><td>14</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>Double Crank Cross Shaft (110T - 300T | JIS-B-6402 Grade-1)</h3>
-            <p>Double crank mechanism with cross-shaft drive built to JIS-B-6402 Grade-1 accuracy for progressive dies and large panels.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW-2-110 (S)</th><th>REW-2-110 (H)</th><th>REW-2-160 (S)</th><th>REW-2-160 (H)</th><th>REW-2-200 (S)</th><th>REW-2-200 (H)</th><th>REW-2-250 (S)</th><th>REW-2-250 (H)</th><th>REW-2-300 (S)</th><th>REW-2-300 (H)</th></tr></thead><tbody><tr><td>Capacity (tf)</td><td>110</td><td>110</td><td>160</td><td>160</td><td>200</td><td>200</td><td>250</td><td>250</td><td>300</td><td>300</td></tr><tr><td>Length of Stroke (mm)</td><td>180</td><td>110</td><td>200</td><td>130</td><td>230</td><td>150</td><td>250</td><td>180</td><td>280</td><td>180</td></tr><tr><td>SPM (Fixed)</td><td>50</td><td>70</td><td>40</td><td>60</td><td>35</td><td>50</td><td>30</td><td>45</td><td>30</td><td>45</td></tr><tr><td>SPM (Variable)</td><td>35-65</td><td>45-90</td><td>30-50</td><td>35-70</td><td>25-45</td><td>30-60</td><td>22-40</td><td>30-50</td><td>20-35</td><td>30-50</td></tr><tr><td>Die Height (mm)</td><td>400</td><td>350</td><td>450</td><td>400</td><td>500</td><td>450</td><td>550</td><td>450</td><td>550</td><td>450</td></tr><tr><td>Area of Slide (mm)</td><td>1430x520</td><td>1430x520</td><td>1560x580</td><td>1560x580</td><td>1850x650</td><td>1850x650</td><td>2100x700</td><td>2100x700</td><td>2100x800</td><td>2100x800</td></tr><tr><td>Area of Bolster (mm)</td><td>1880x680</td><td>1880x680</td><td>2040x760</td><td>2040x760</td><td>2420x840</td><td>2420x840</td><td>2700x920</td><td>2700x920</td><td>2700x940</td><td>2700x940</td></tr><tr><td>Bolster Thickness (mm)</td><td>150</td><td>150</td><td>160</td><td>160</td><td>170</td><td>170</td><td>180</td><td>180</td><td>200</td><td>200</td></tr><tr><td>Main Motor (Fixed / Var)</td><td>10HP / 15HP</td><td>10HP / 15HP</td><td>15HP / 20HP</td><td>15HP / 20HP</td><td>20HP / 25HP</td><td>20HP / 25HP</td><td>25HP / 30HP</td><td>25HP / 30HP</td><td>30HP / 40HP</td><td>30HP / 40HP</td></tr><tr><td>Overall Height (mm)</td><td>3098</td><td>3013</td><td>3378</td><td>3293</td><td>3730</td><td>3730</td><td>4138</td><td>4138</td><td>4368</td><td>4218</td></tr><tr><td>Accuracy Standard</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>Over Crank Shearing (1270 - 3100 mm MS)</h3>
-            <p>Mechanical over-crank guillotine shear for cutting mild steel plates, sheets, aluminum, and strips up to 12 mm MS.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW O1250</th><th>REW O2000</th><th>REW O2500</th><th>REW H2000</th><th>REW H2500</th><th>REW H3000</th></tr></thead><tbody><tr><td>Shearing Length MS (mm)</td><td>1270 / 1525</td><td>2050</td><td>2540</td><td>2050</td><td>2540</td><td>3100</td></tr><tr><td>Shearing Thickness MS (mm)</td><td>6 / 8</td><td>6 / 8</td><td>6 / 8</td><td>10 / 12</td><td>10 / 12</td><td>10 / 12</td></tr><tr><td>Size of Blades (mm)</td><td>1270x75x23</td><td>2050x75x23</td><td>2540x75x23</td><td>2050x100x23</td><td>2540x100x23</td><td>3100x100x23</td></tr><tr><td>Blade Segments</td><td>2</td><td>4</td><td>4</td><td>4</td><td>4</td><td>6</td></tr><tr><td>Max. Back Gauge Gap (mm)</td><td>20-500</td><td>20-600</td><td>20-600</td><td>20-600</td><td>20-600</td><td>20-600</td></tr><tr><td>Max. Front Gauge Gap (mm)</td><td>600</td><td>750</td><td>750</td><td>750</td><td>750</td><td>750</td></tr><tr><td>Strokes / Min</td><td>40 / 35</td><td>40 / 35</td><td>40 / 35</td><td>35 / 30</td><td>35 / 30</td><td>35 / 30</td></tr><tr><td>Required HP / 1440 RPM</td><td>10</td><td>15</td><td>20</td><td>25</td><td>25</td><td>30</td></tr></tbody></table>
-            </div>
-          </div>
-
-          <div class="specs-panel" style="margin-top:24px;">
-            <h3>Mechanical Press Brake (20T - 200T | Up to 3125 mm)</h3>
-            <p>Flywheel-and-crank mechanical press brake designed for repetitive sheet metal and plate bending across 11 models.</p>
-            <div class="table-wrap">
-              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>MP8 215 (20T)</th><th>MP8 229 (25T)</th><th>MP8 620 (65T)</th><th>MP8 825 (80T)</th><th>MP8 1025 (100T)</th><th>MP8 1031 (100T)</th><th>MP8 1225 (120T)</th><th>MP8 1231 (125T)</th><th>MP8 1420 (140T)</th><th>MP8 1531 (150T)</th><th>MP8 2031 (200T)</th></tr></thead><tbody><tr><td>Capacity (Tons)</td><td>20</td><td>25</td><td>65</td><td>80</td><td>100</td><td>100</td><td>120</td><td>125</td><td>140</td><td>150</td><td>200</td></tr><tr><td>Bending Cap. (L x Thk mm)</td><td>1525x1.6</td><td>2030x1.6</td><td>2030x4</td><td>2540x4</td><td>2540x5</td><td>3125x4</td><td>2540x5</td><td>3125x5</td><td>2030x8</td><td>3125x6</td><td>3125x8</td></tr><tr><td>Dist. Between Housing (mm)</td><td>990</td><td>1220</td><td>1220</td><td>1700</td><td>1700</td><td>1700</td><td>1700</td><td>1700</td><td>1420</td><td>1900</td><td>1900</td></tr><tr><td>Stroke Length (mm)</td><td>50</td><td>50</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td></tr><tr><td>Strokes / Min</td><td>30</td><td>30</td><td>30</td><td>30</td><td>25</td><td>25</td><td>25</td><td>25</td><td>25</td><td>25</td><td>20</td></tr><tr><td>Shut Height (mm)</td><td>200</td><td>200</td><td>220</td><td>220</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td></tr><tr><td>Die Space (mm)</td><td>1525x125</td><td>2030x150</td><td>2030x200</td><td>2540x200</td><td>2540x254</td><td>3125x200</td><td>2540x254</td><td>3125x254</td><td>2030x254</td><td>3125x254</td><td>3125x254</td></tr><tr><td>Main Motor (H.P.)</td><td>3</td><td>5</td><td>7.5</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>25</td><td>30</td></tr><tr><td>Approx. Weight (Kgs)</td><td>2150</td><td>2450</td><td>3300</td><td>5500</td><td>6900</td><td>7800</td><td>8300</td><td>8900</td><td>6500</td><td>9400</td><td>12500</td></tr></tbody></table>
-            </div>
-          </div>
-        </noscript>
-
         <div class="custom-spec-note">
           <div>
             <h3>Custom-Rated Lines (Straight Side Single Crank, Hydraulic Press &amp; Hydraulic Shear)</h3>
@@ -402,6 +340,155 @@
           <a href="./contact.html?line=Straight%20Side%20Single%20Crank%20%2F%20Hydraulic%20Press&amp;model=Custom%20Specification" class="btn btn-ghost">
             Request Custom Sheet
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="forge-section" id="all-series-reference">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-kicker">Complete Published Reference</span>
+          <h2>All 8 Specification Series (10T to 300T)</h2>
+          <p>
+            Full technical tables across H-Frame, C-Frame, Pneumatic, Cross-Shaft, Double Crank (JIS-B-6402 Grade-1), Over Crank Shearing, and Mechanical Press Brake lines.
+          </p>
+        </div>
+        <div id="all-series-panels">
+          <article class="specs-panel spec-ref-panel" id="series-h-frame">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">30T - 300T</span>
+                <h3>H-Frame / Pillar Press</h3>
+                <p>Closed H-shaped frame designed for high-load punching, blanking, bending, heavy stamping, and deep drawing.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=h-frame#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=h-frame" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>30 T</th><th>50 T</th><th>80 T</th><th>100 T</th><th>150 T</th><th>200 T</th><th>250 T</th><th>300 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td><td>204</td><td>228</td><td>255</td></tr><tr><td>Stroke (mm)</td><td>76</td><td>102</td><td>115</td><td>125</td><td>152</td><td>175</td><td>200</td><td>225</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>355</td><td>380</td><td>405</td><td>450</td><td>510</td><td>600</td><td>700</td><td>750</td></tr><tr><td>Bed Size (W x L mm)</td><td>450 x 450</td><td>500 x 500</td><td>600 x 600</td><td>700 x 700</td><td>750 x 750</td><td>850 x 850</td><td>1000 x 1000</td><td>1200 x 1200</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>710</td><td>830</td><td>910</td><td>1020</td><td>1210</td><td>1270</td><td>1390</td><td>1478</td></tr><tr><td>Gear Dia (mm)</td><td>610</td><td>663</td><td>785</td><td>867</td><td>1010</td><td>1066</td><td>125</td><td>1326</td></tr><tr><td>Motor H.P. / RPM</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td><td>20 / 1440</td><td>25 / 1440</td><td>30 / 1440</td></tr><tr><td>Strokes per Minute</td><td>50</td><td>50</td><td>40</td><td>40</td><td>35</td><td>35</td><td>30</td><td>30</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-h-pneumatic">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">30T - 300T | Air Clutch</span>
+                <h3>H-Frame Pneumatic Press</h3>
+                <p>Rigid H-shaped pillar frame combined with compressed-air clutch control at 5.5 kg/cm2 and die cushion support.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=h-pneumatic#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=h-pneumatic" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>30 T</th><th>50 T</th><th>80 T</th><th>100 T</th><th>150 T</th><th>200 T</th><th>250 T</th><th>300 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td><td>204</td><td>228</td><td>255</td></tr><tr><td>Stroke (mm)</td><td>76</td><td>102</td><td>115</td><td>125</td><td>152</td><td>175</td><td>200</td><td>225</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>355</td><td>380</td><td>405</td><td>450</td><td>510</td><td>600</td><td>700</td><td>750</td></tr><tr><td>Bed Size (W x L mm)</td><td>450 x 450</td><td>500 x 500</td><td>600 x 600</td><td>700 x 700</td><td>750 x 750</td><td>850 x 850</td><td>1000 x 1000</td><td>1200 x 1200</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>710</td><td>830</td><td>910</td><td>1020</td><td>1210</td><td>1270</td><td>1390</td><td>1478</td></tr><tr><td>Gear Dia (mm)</td><td>610</td><td>663</td><td>785</td><td>867</td><td>1010</td><td>1066</td><td>125</td><td>1326</td></tr><tr><td>Clutch Air Pressure (Kg/Cm2)</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td></tr><tr><td>Die Cushion Capacity (T)</td><td>3.0</td><td>5.0</td><td>5.0</td><td>10.0</td><td>15.0</td><td>20.0</td><td>25.0</td><td>30.0</td></tr><tr><td>Cushion Stroke Length (mm)</td><td>45</td><td>65</td><td>65</td><td>85</td><td>100</td><td>110</td><td>110</td><td>120</td></tr><tr><td>Cushion Air Pressure (Kg/Cm2)</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Motor H.P. / RPM</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td><td>20 / 1440</td><td>25 / 1440</td><td>30 / 1440</td></tr><tr><td>Strokes per Minute</td><td>50</td><td>50</td><td>40</td><td>40</td><td>35</td><td>35</td><td>30</td><td>30</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-c-frame">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">10T - 150T</span>
+                <h3>C-Frame / Inclinable</h3>
+                <p>C-shaped gap-frame structure with easy working-area access for punching, blanking, bending, embossing, and sheet metal.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=c-frame#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=c-frame" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>10 T</th><th>20 T</th><th>30 T</th><th>50 T</th><th>75 T</th><th>100 T</th><th>150 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>85</td><td>95</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td></tr><tr><td>Stroke (mm)</td><td>50</td><td>76</td><td>76</td><td>100</td><td>112</td><td>125</td><td>150</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>280</td><td>325</td><td>355</td><td>432</td><td>482</td><td>600</td><td>650</td></tr><tr><td>Bed Size (W x L mm)</td><td>325 x 500</td><td>382 x 560</td><td>445 x 660</td><td>530 x 752</td><td>610 x 782</td><td>675 x 1020</td><td>760 x 1100</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>525</td><td>660</td><td>710</td><td>830</td><td>910</td><td>890</td><td>1210</td></tr><tr><td>Gear Dia (mm)</td><td>535</td><td>561</td><td>610</td><td>660</td><td>780</td><td>865</td><td>1010</td></tr><tr><td>Motor H.P. / RPM</td><td>2 / 1440</td><td>2 / 1440</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td></tr><tr><td>Strokes per Minute</td><td>55</td><td>50</td><td>50</td><td>40</td><td>40</td><td>40</td><td>30</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-c-pneumatic">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">10T - 150T | Air Clutch</span>
+                <h3>C-Frame Pneumatic</h3>
+                <p>Compact gap-frame pneumatic press providing three-side access for high-speed electrical, hardware, and automotive stamping.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=c-pneumatic#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=c-pneumatic" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>10 T</th><th>20 T</th><th>30 T</th><th>50 T</th><th>75 T</th><th>100 T</th><th>150 T</th></tr></thead><tbody><tr><td>Crank Shaft Dia (mm)</td><td>85</td><td>95</td><td>102</td><td>110</td><td>140</td><td>153</td><td>178</td></tr><tr><td>Stroke (mm)</td><td>50</td><td>76</td><td>76</td><td>100</td><td>112</td><td>125</td><td>150</td></tr><tr><td>Bed to Ram Distance (mm)</td><td>280</td><td>325</td><td>355</td><td>432</td><td>482</td><td>600</td><td>650</td></tr><tr><td>Bed Size (W x L mm)</td><td>325 x 500</td><td>382 x 560</td><td>445 x 660</td><td>530 x 752</td><td>610 x 782</td><td>675 x 1020</td><td>760 x 1100</td></tr><tr><td>Fly Wheel Dia (mm)</td><td>525</td><td>660</td><td>710</td><td>830</td><td>910</td><td>890</td><td>1210</td></tr><tr><td>Gear Dia (mm)</td><td>535</td><td>561</td><td>610</td><td>660</td><td>780</td><td>865</td><td>1010</td></tr><tr><td>Clutch Air Pressure (Kg/Cm2)</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td><td>5.5</td></tr><tr><td>Die Cushion Capacity (T)</td><td>1.6</td><td>1.6</td><td>3.0</td><td>5.0</td><td>5.0</td><td>10.0</td><td>15.0</td></tr><tr><td>Cushion Stroke Length (mm)</td><td>25</td><td>25</td><td>45</td><td>65</td><td>65</td><td>85</td><td>100</td></tr><tr><td>Cushion Air Pressure (Kg/Cm2)</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Motor H.P. / RPM</td><td>2 / 1440</td><td>2 / 1440</td><td>3 / 1440</td><td>5 / 1440</td><td>7.5 / 1440</td><td>10 / 1440</td><td>15 / 1440</td></tr><tr><td>Strokes per Minute</td><td>55</td><td>50</td><td>50</td><td>40</td><td>40</td><td>40</td><td>30</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-cross-shaft">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">35T - 250T | Up to 200 SPM</span>
+                <h3>Cross Shaft Series (REW)</h3>
+                <p>Crank and cross-shaft drive mechanism for balanced force distribution across Ungeared (NG), High-Speed Geared (HG), and Standard Geared (SG) models.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=cross-shaft#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=cross-shaft" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW-35 NG</th><th>REW-35 HG</th><th>REW-35 SG</th><th>REW-45 NG</th><th>REW-45 HG</th><th>REW-45 SG</th><th>REW-63 NG</th><th>REW-63 HG</th><th>REW-63 SG</th><th>REW-80 HG</th><th>REW-80 SG</th><th>REW-110 HG</th><th>REW-110 SG</th><th>REW-160 HG</th><th>REW-160 SG</th><th>REW-200 HG</th><th>REW-200 SG</th><th>REW-250 HG</th><th>REW-250 SG</th></tr></thead><tbody><tr><td>Capacity (Tonne)</td><td>35</td><td>35</td><td>35</td><td>45</td><td>45</td><td>45</td><td>63</td><td>63</td><td>63</td><td>80</td><td>80</td><td>110</td><td>110</td><td>160</td><td>160</td><td>200</td><td>200</td><td>250</td><td>250</td></tr><tr><td>Fix Stroke (mm)</td><td>40</td><td>40</td><td>90</td><td>50</td><td>50</td><td>110</td><td>50</td><td>50</td><td>130</td><td>60</td><td>150</td><td>70</td><td>160</td><td>80</td><td>200</td><td>90</td><td>220</td><td>100</td><td>250</td></tr><tr><td>Adjustable Stroke (mm)</td><td>8-40</td><td>8-40</td><td>8-88</td><td>8-50</td><td>8-50</td><td>8-88</td><td>8-50</td><td>8-50</td><td>8-100</td><td>8-60</td><td>8-100</td><td>8-70</td><td>8-125</td><td>-</td><td>8-160</td><td>-</td><td>-</td><td>-</td><td>20-160</td></tr><tr><td>SPM (Fix)</td><td>150</td><td>130</td><td>80</td><td>140</td><td>120</td><td>70</td><td>130</td><td>100</td><td>60</td><td>100</td><td>60</td><td>80</td><td>50</td><td>80</td><td>40</td><td>65</td><td>35</td><td>55</td><td>30</td></tr><tr><td>SPM (Variable)</td><td>100-200</td><td>80-170</td><td>60-90</td><td>100-180</td><td>80-160</td><td>50-80</td><td>100-160</td><td>70-150</td><td>40-70</td><td>60-130</td><td>40-70</td><td>60-120</td><td>35-60</td><td>50-100</td><td>30-50</td><td>40-80</td><td>25-45</td><td>30-70</td><td>25-40</td></tr><tr><td>Die Height (mm)</td><td>250</td><td>250</td><td>250</td><td>270</td><td>270</td><td>270</td><td>300</td><td>300</td><td>300</td><td>330</td><td>330</td><td>360</td><td>360</td><td>400</td><td>400</td><td>450</td><td>450</td><td>450</td><td>450</td></tr><tr><td>Slide Area (mm)</td><td>380x300</td><td>380x300</td><td>380x300</td><td>430x350</td><td>430x350</td><td>430x350</td><td>500x400</td><td>500x400</td><td>500x400</td><td>560x460</td><td>560x460</td><td>650x520</td><td>650x520</td><td>720x580</td><td>720x580</td><td>860x650</td><td>860x650</td><td>960x720</td><td>960x720</td></tr><tr><td>Bolster Area (mm)</td><td>780x400</td><td>780x400</td><td>780x400</td><td>840x440</td><td>840x440</td><td>840x440</td><td>900x520</td><td>900x520</td><td>900x520</td><td>1050x600</td><td>1050x600</td><td>1150x680</td><td>1150x680</td><td>1250x760</td><td>1250x760</td><td>1400x840</td><td>1400x840</td><td>1500x900</td><td>1500x900</td></tr><tr><td>Bolster Thickness (mm)</td><td>85</td><td>85</td><td>85</td><td>110</td><td>110</td><td>110</td><td>120</td><td>120</td><td>120</td><td>140</td><td>140</td><td>140</td><td>140</td><td>160</td><td>160</td><td>180</td><td>180</td><td>180</td><td>180</td></tr><tr><td>Main Motor Fix (HP x P)</td><td>3x4</td><td>3x4</td><td>3x4</td><td>5x4</td><td>5x4</td><td>5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>7.5x4</td><td>10x4</td><td>10x4</td><td>15x4</td><td>15x4</td><td>20x4</td><td>20x4</td><td>25x4</td><td>25x4</td></tr><tr><td>Die Cushion Capacity (T)</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>8</td><td>8</td><td>10</td><td>10</td><td>14</td><td>14</td><td>14</td><td>14</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-double-crank">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">110T - 300T | JIS-B-6402 Grade-1</span>
+                <h3>Double Crank Cross Shaft</h3>
+                <p>Double crank mechanism with cross-shaft drive built to JIS-B-6402 Grade-1 accuracy for progressive dies and large panels.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=double-crank#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=double-crank" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW-2-110 (S)</th><th>REW-2-110 (H)</th><th>REW-2-160 (S)</th><th>REW-2-160 (H)</th><th>REW-2-200 (S)</th><th>REW-2-200 (H)</th><th>REW-2-250 (S)</th><th>REW-2-250 (H)</th><th>REW-2-300 (S)</th><th>REW-2-300 (H)</th></tr></thead><tbody><tr><td>Capacity (tf)</td><td>110</td><td>110</td><td>160</td><td>160</td><td>200</td><td>200</td><td>250</td><td>250</td><td>300</td><td>300</td></tr><tr><td>Length of Stroke (mm)</td><td>180</td><td>110</td><td>200</td><td>130</td><td>230</td><td>150</td><td>250</td><td>180</td><td>280</td><td>180</td></tr><tr><td>SPM (Fixed)</td><td>50</td><td>70</td><td>40</td><td>60</td><td>35</td><td>50</td><td>30</td><td>45</td><td>30</td><td>45</td></tr><tr><td>SPM (Variable)</td><td>35-65</td><td>45-90</td><td>30-50</td><td>35-70</td><td>25-45</td><td>30-60</td><td>22-40</td><td>30-50</td><td>20-35</td><td>30-50</td></tr><tr><td>Die Height (mm)</td><td>400</td><td>350</td><td>450</td><td>400</td><td>500</td><td>450</td><td>550</td><td>450</td><td>550</td><td>450</td></tr><tr><td>Area of Slide (mm)</td><td>1430x520</td><td>1430x520</td><td>1560x580</td><td>1560x580</td><td>1850x650</td><td>1850x650</td><td>2100x700</td><td>2100x700</td><td>2100x800</td><td>2100x800</td></tr><tr><td>Area of Bolster (mm)</td><td>1880x680</td><td>1880x680</td><td>2040x760</td><td>2040x760</td><td>2420x840</td><td>2420x840</td><td>2700x920</td><td>2700x920</td><td>2700x940</td><td>2700x940</td></tr><tr><td>Bolster Thickness (mm)</td><td>150</td><td>150</td><td>160</td><td>160</td><td>170</td><td>170</td><td>180</td><td>180</td><td>200</td><td>200</td></tr><tr><td>Main Motor (Fixed / Var)</td><td>10HP / 15HP</td><td>10HP / 15HP</td><td>15HP / 20HP</td><td>15HP / 20HP</td><td>20HP / 25HP</td><td>20HP / 25HP</td><td>25HP / 30HP</td><td>25HP / 30HP</td><td>30HP / 40HP</td><td>30HP / 40HP</td></tr><tr><td>Overall Height (mm)</td><td>3098</td><td>3013</td><td>3378</td><td>3293</td><td>3730</td><td>3730</td><td>4138</td><td>4138</td><td>4368</td><td>4218</td></tr><tr><td>Accuracy Standard</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td><td>JIS-B-6402 GR-1</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-shearing">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">1270 - 3100 mm MS</span>
+                <h3>Over Crank Shearing</h3>
+                <p>Mechanical over-crank guillotine shear for cutting mild steel plates, sheets, aluminum, and strips up to 12 mm MS.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=shearing#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=shearing" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>REW O1250</th><th>REW O2000</th><th>REW O2500</th><th>REW H2000</th><th>REW H2500</th><th>REW H3000</th></tr></thead><tbody><tr><td>Shearing Length MS (mm)</td><td>1270 / 1525</td><td>2050</td><td>2540</td><td>2050</td><td>2540</td><td>3100</td></tr><tr><td>Shearing Thickness MS (mm)</td><td>6 / 8</td><td>6 / 8</td><td>6 / 8</td><td>10 / 12</td><td>10 / 12</td><td>10 / 12</td></tr><tr><td>Size of Blades (mm)</td><td>1270x75x23</td><td>2050x75x23</td><td>2540x75x23</td><td>2050x100x23</td><td>2540x100x23</td><td>3100x100x23</td></tr><tr><td>Blade Segments</td><td>2</td><td>4</td><td>4</td><td>4</td><td>4</td><td>6</td></tr><tr><td>Max. Back Gauge Gap (mm)</td><td>20-500</td><td>20-600</td><td>20-600</td><td>20-600</td><td>20-600</td><td>20-600</td></tr><tr><td>Max. Front Gauge Gap (mm)</td><td>600</td><td>750</td><td>750</td><td>750</td><td>750</td><td>750</td></tr><tr><td>Strokes / Min</td><td>40 / 35</td><td>40 / 35</td><td>40 / 35</td><td>35 / 30</td><td>35 / 30</td><td>35 / 30</td></tr><tr><td>Required HP / 1440 RPM</td><td>10</td><td>15</td><td>20</td><td>25</td><td>25</td><td>30</td></tr></tbody></table>
+            </div>
+          </article>
+
+          <article class="specs-panel spec-ref-panel" id="series-press-brake">
+            <div class="spec-ref-head">
+              <div>
+                <span class="anatomy-badge">20T - 200T | Up to 3125 mm</span>
+                <h3>Mechanical Press Brake</h3>
+                <p>Flywheel-and-crank mechanical press brake designed for repetitive sheet metal and plate bending across 11 models.</p>
+              </div>
+              <div class="catalog-actions">
+                <a href="./specifications.html?series=press-brake#specs-section" class="machine-card-action">Inspect in Explorer</a>
+                <a href="./contact.html?series=press-brake" class="machine-card-action">Request Quote</a>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table"><thead><tr><th>Specification Parameter</th><th>MP8 215 (20T)</th><th>MP8 229 (25T)</th><th>MP8 620 (65T)</th><th>MP8 825 (80T)</th><th>MP8 1025 (100T)</th><th>MP8 1031 (100T)</th><th>MP8 1225 (120T)</th><th>MP8 1231 (125T)</th><th>MP8 1420 (140T)</th><th>MP8 1531 (150T)</th><th>MP8 2031 (200T)</th></tr></thead><tbody><tr><td>Capacity (Tons)</td><td>20</td><td>25</td><td>65</td><td>80</td><td>100</td><td>100</td><td>120</td><td>125</td><td>140</td><td>150</td><td>200</td></tr><tr><td>Bending Cap. (L x Thk mm)</td><td>1525x1.6</td><td>2030x1.6</td><td>2030x4</td><td>2540x4</td><td>2540x5</td><td>3125x4</td><td>2540x5</td><td>3125x5</td><td>2030x8</td><td>3125x6</td><td>3125x8</td></tr><tr><td>Dist. Between Housing (mm)</td><td>990</td><td>1220</td><td>1220</td><td>1700</td><td>1700</td><td>1700</td><td>1700</td><td>1700</td><td>1420</td><td>1900</td><td>1900</td></tr><tr><td>Stroke Length (mm)</td><td>50</td><td>50</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td><td>75</td></tr><tr><td>Strokes / Min</td><td>30</td><td>30</td><td>30</td><td>30</td><td>25</td><td>25</td><td>25</td><td>25</td><td>25</td><td>25</td><td>20</td></tr><tr><td>Shut Height (mm)</td><td>200</td><td>200</td><td>220</td><td>220</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td><td>275</td></tr><tr><td>Die Space (mm)</td><td>1525x125</td><td>2030x150</td><td>2030x200</td><td>2540x200</td><td>2540x254</td><td>3125x200</td><td>2540x254</td><td>3125x254</td><td>2030x254</td><td>3125x254</td><td>3125x254</td></tr><tr><td>Main Motor (H.P.)</td><td>3</td><td>5</td><td>7.5</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>25</td><td>30</td></tr><tr><td>Approx. Weight (Kgs)</td><td>2150</td><td>2450</td><td>3300</td><td>5500</td><td>6900</td><td>7800</td><td>8300</td><td>8900</td><td>6500</td><td>9400</td><td>12500</td></tr></tbody></table>
+            </div>
+          </article>
         </div>
       </div>
     </section>
